@@ -18,6 +18,9 @@ key_takeaways:
 type: "LinkedIn"
 
 order: 6
+permalink: /free/how-it-works/
+redirect_from:
+  - /free/linkedin-algorithm-views-leads/
 
 ---
 
@@ -244,7 +247,9 @@ LinkedIn дивиться:
 <div class="article-callout">
   <p><span class="text-highlight">Цей блок та інші додаткові матеріали</span> доступні в <a href="https://secure.wayforpay.com/sub/firstprofile">закритому просторі «Профіль Першого Вибору»</a>, а повну систему роботи з профілем, контентом, алгоритмами та можливостями можна пройти у <a href="/frame/">Career Builder Framework</a>.</p>
   <p><a class="button primary product-gradient-link" href="/frame/">Подивитися Framework</a></p>
-</div>`r`n`r`n## 13. Нові «анти-сигнали»: як легко вбити охоплення
+</div>
+
+## 13. Нові «анти-сигнали»: як легко вбити охоплення
 
 <div class="article-callout recommendation-callout">
   <p><strong>Готова система для цього блоку.</strong> Якщо хочеш уникати анти-сигналів і не вбивати охоплення помилками в активності, її можна забрати <a href="https://secure.wayforpay.com/payment/level2.link">тут</a>.</p>
