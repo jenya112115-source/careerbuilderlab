@@ -93,3 +93,9 @@ exclude:
   - assets/images/profile.png
   - _products/*.webp
   - vendor
+  # Internal SEO working documents are not public landing pages.
+  - seo
+  - "14. Design System.md"
+  - "Career_Builder_Framework_Landing_Copy (1).md"
+  - SEO_STRATEGY.md
+  - "Що робити, коли ти тільки починаєш вести LinkedIn.md"
