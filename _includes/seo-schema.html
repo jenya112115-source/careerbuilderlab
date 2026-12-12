@@ -1,22 +1,52 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Career Builder Lab",
-  "founder": {
-    "@type": "Person",
-    "name": "Євгеній Гребіненко",
-    "sameAs": "{{ site.data.brand.linkedin }}"
-  },
-  "description": "{{ site.description | escape }}",
-  "url": "{{ page.url | absolute_url }}",
-  "areaServed": "UA",
-  "knowsAbout": [
-    "LinkedIn",
-    "персональний маркетинг",
-    "особистий бренд",
-    "контент-стратегія",
-    "кар'єрна видимість"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "Career Builder Lab",
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}{{ '/assets/images/new_cbl_logo.png' | relative_url }}",
+      "founder": {"@id": "{{ site.url }}/#author"},
+      "sameAs": ["{{ site.data.brand.linkedin }}", "{{ site.data.brand.telegram }}"]
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#author",
+      "name": "Євгеній Гребіненко",
+      "url": "{{ site.url }}/contact/",
+      "sameAs": ["{{ site.data.brand.linkedin }}", "{{ site.data.brand.telegram }}"],
+      "jobTitle": "Стратег персонального маркетингу"
+    }{% if page.url == '/' %},
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "name": "Career Builder Lab",
+      "url": "{{ site.url }}/",
+      "publisher": {"@id": "{{ site.url }}/#organization"},
+      "inLanguage": "uk"
+    }{% endif %}{% if page.collection == 'posts' %},
+    {
+      "@type": "BlogPosting",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "{{ site.url }}{{ page.url }}"},
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.updated | default: page.date | date_to_xmlschema }}",
+      "author": {"@id": "{{ site.url }}/#author"},
+      "publisher": {"@id": "{{ site.url }}/#organization"},
+      "image": "{{ site.url }}{{ page.image | default: '/assets/images/og_cbl_image.webp' }}"
+    }{% endif %}{% if page.collection == 'products' %},
+    {
+      "@type": "Product",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "brand": {"@id": "{{ site.url }}/#organization"}{% if page.price and page.price contains 'UAH' and page.price does not contain 'від' %},
+      "offers": {"@type": "Offer", "price": "{{ page.price | remove: ' грн' | remove: '$' | strip }}", "priceCurrency": "UAH", "availability": "https://schema.org/InStock", "url": "{{ site.url }}{{ page.url }}"}{% endif %}
+    }{% endif %}
   ]
 }
 </script>
