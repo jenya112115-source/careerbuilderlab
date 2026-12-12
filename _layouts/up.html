@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    {% include head.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/up.css' | relative_url }}">
+    <meta name="twitter:description" content="{{ page.description | escape }}">
+    <meta property="og:image:alt" content="Статистика охоплення публікацій у LinkedIn">
+  </head>
+  <body class="up-body">
+    {{ content }}
+    <script src="{{ '/assets/js/up.js' | relative_url }}" defer></script>
+  </body>
+</html>
