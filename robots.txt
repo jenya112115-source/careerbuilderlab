@@ -6,4 +6,4 @@ Allow: /
 
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 
-Sitemap: {{ "/sitemap.xml" | absolute_url }}
+Sitemap: https://firstchoice.qzz.io/sitemap.xml

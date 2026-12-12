@@ -63,6 +63,7 @@ defaults:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-feed
   - jekyll-redirect-from
 
 markdown: kramdown
@@ -99,3 +100,4 @@ exclude:
   - "Career_Builder_Framework_Landing_Copy (1).md"
   - SEO_STRATEGY.md
   - "Що робити, коли ти тільки починаєш вести LinkedIn.md"
+  - Screenshots_up/text.md
