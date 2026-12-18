@@ -44,8 +44,8 @@
       "name": {{ page.title | jsonify }},
       "description": {{ page.description | jsonify }},
       "url": "{{ site.url }}{{ page.url }}",
-      "brand": {"@id": "{{ site.url }}/#organization"}{% if page.price and page.price contains 'UAH' and page.price does not contain 'від' %},
-      "offers": {"@type": "Offer", "price": "{{ page.price | remove: ' грн' | remove: '$' | strip }}", "priceCurrency": "UAH", "availability": "https://schema.org/InStock", "url": "{{ site.url }}{{ page.url }}"}{% endif %}
+      "brand": {"@id": "{{ site.url }}/#organization"}{% if page.price and page.price contains 'UAH' %}{% unless page.price contains 'від' %},
+      "offers": {"@type": "Offer", "price": "{{ page.price | remove: ' грн' | remove: '$' | strip }}", "priceCurrency": "UAH", "availability": "https://schema.org/InStock", "url": "{{ site.url }}{{ page.url }}"}{% endunless %}{% endif %}
     }{% endif %}
   ]
 }
