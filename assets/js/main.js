@@ -34,6 +34,33 @@
     link.setAttribute('rel', 'noopener');
   });
 
+  var blogFilters = document.querySelectorAll('[data-blog-filter]');
+  var blogCards = document.querySelectorAll('[data-blog-card]');
+  var blogEmpty = document.querySelector('[data-blog-empty]');
+
+  if (blogFilters.length && blogCards.length) {
+    blogFilters.forEach(function (filter) {
+      filter.addEventListener('click', function () {
+        var selected = filter.getAttribute('data-blog-filter');
+        var visible = 0;
+
+        blogFilters.forEach(function (button) {
+          var active = button === filter;
+          button.classList.toggle('is-active', active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+
+        blogCards.forEach(function (card) {
+          var matches = selected === 'all' || card.getAttribute('data-category') === selected;
+          card.hidden = !matches;
+          if (matches) visible += 1;
+        });
+
+        if (blogEmpty) blogEmpty.hidden = visible > 0;
+      });
+    });
+  }
+
   document.querySelectorAll('[data-premium-show-all]').forEach(function (button) {
     var defaultText = button.textContent;
     var expandedText = button.getAttribute('data-expanded-text') || 'СКРИТИ';
@@ -144,3 +171,4 @@
     });
   });
 })();
+
