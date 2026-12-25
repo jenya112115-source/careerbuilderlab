@@ -13,6 +13,11 @@ layout: default
       {% if page.reading_time %}<span>{{ page.reading_time }}</span>{% endif %}
     </div>
   </header>
+  {% if page.hero_image %}
+    <figure class="article-hero-image container narrow">
+      <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | default: page.title }}" loading="eager" decoding="async">
+    </figure>
+  {% endif %}
   {% if page.draft_notice %}
     <div class="container narrow">
       <div class="soon-panel">
@@ -27,4 +32,5 @@ layout: default
   </div>
 </article>
 {% include cta.html %}
+
 
