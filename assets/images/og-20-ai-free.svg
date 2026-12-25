@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">20 AI-сервісів безкоштовно</title>
+  <desc id="desc">Святкові бонуси, кредити та корисні інструменти на 2027 рік</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081226"/>
+      <stop offset="0.55" stop-color="#101c3d"/>
+      <stop offset="1" stop-color="#182b53"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21d4fd"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1030" cy="72" r="230" fill="#21d4fd" opacity=".12" filter="url(#glow)"/>
+  <circle cx="930" cy="560" r="250" fill="#7c5cff" opacity=".15" filter="url(#glow)"/>
+  <path d="M745 0h455v630H745z" fill="#050b18" opacity=".28"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".85">
+    <rect x="794" y="108" width="120" height="120" rx="24"/>
+    <rect x="958" y="192" width="120" height="120" rx="24"/>
+    <rect x="778" y="356" width="120" height="120" rx="24"/>
+    <path d="M914 168l44 62M958 312l-60 44M898 416l60-104"/>
+  </g>
+  <g fill="#f5fbff" font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="86" font-size="24" font-weight="700" letter-spacing="4">FIRSTCHOICE / БЛОГ</text>
+    <text x="70" y="225" font-size="92" font-weight="800">20 AI-сервісів</text>
+    <text x="74" y="315" font-size="64" font-weight="800" fill="#21d4fd">безкоштовно</text>
+    <text x="76" y="380" font-size="27" fill="#d6e5ff">Святкові бонуси, кредити та інструменти</text>
+    <text x="76" y="418" font-size="27" fill="#d6e5ff">для роботи, контенту й розвитку у 2027 році</text>
+  </g>
+  <g transform="translate(832 120)">
+    <rect x="0" y="0" width="120" height="120" rx="24" fill="#0d1830" stroke="#21d4fd" stroke-width="3"/>
+    <path d="M36 62h48M60 38v48" stroke="#21d4fd" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(996 204)">
+    <rect x="0" y="0" width="120" height="120" rx="24" fill="#0d1830" stroke="#7c5cff" stroke-width="3"/>
+    <circle cx="60" cy="60" r="27" fill="none" stroke="#fff" stroke-width="7"/>
+    <path d="M60 33v54M33 60h54" stroke="#fff" stroke-width="5"/>
+  </g>
+  <g transform="translate(816 368)">
+    <rect x="0" y="0" width="120" height="120" rx="24" fill="#0d1830" stroke="#21d4fd" stroke-width="3"/>
+    <path d="M34 42h52v37H34zM45 91h30" fill="none" stroke="#21d4fd" stroke-width="6"/>
+  </g>
+  <text x="76" y="560" fill="#8ca6ca" font-family="Arial, Helvetica, sans-serif" font-size="22">Практична добірка Євгенія Гребіненка</text>
+</svg>
+
