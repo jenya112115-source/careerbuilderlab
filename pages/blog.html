@@ -22,10 +22,17 @@ description: "Статті, розбори і практичні матеріа�
     <div class="blog-list" data-blog-grid>
       {% for post in site.posts %}
         <article class="post-preview blog-card{% if forloop.first %} blog-card-featured{% endif %}{% if post.draft_notice %} soon-card blog-draft-preview{% endif %}" data-blog-card data-category="{{ post.category | default: 'Інше' | slugify }}">
-          <div class="blog-card-visual" aria-hidden="true">
-            <span>{{ post.category | default: "Блог" }}</span>
-            <strong>{{ post.date | date: "%d.%m" }}</strong>
-          </div>
+          {% if post.draft_notice %}
+            <div class="blog-card-visual" aria-hidden="true">
+              <span>{{ post.category | default: "Блог" }}</span>
+              <strong>{{ post.date | date: "%d.%m" }}</strong>
+            </div>
+          {% else %}
+            <a class="blog-card-visual" href="{{ post.url | relative_url }}" aria-label="Відкрити статтю: {{ post.title }}">
+              <span>{{ post.category | default: "Блог" }}</span>
+              <strong>{{ post.date | date: "%d.%m" }}</strong>
+            </a>
+          {% endif %}
           <div class="blog-card-copy">
             <p class="eyebrow">{{ post.category | default: "Блог" }} · {{ post.date | date: "%d.%m.%Y" }}</p>
           {% if post.draft_notice %}
