@@ -2526,6 +2526,13 @@ h3 {
     linear-gradient(135deg, var(--violet), var(--blue) 48%, var(--cyan));
   color: #fff;
   font-family: var(--font-serif);
+  text-decoration: none;
+  transition: filter .2s ease;
+}
+
+a.blog-card-visual:hover {
+  color: #fff;
+  filter: saturate(1.12) brightness(1.05);
 }
 
 .blog-card:nth-child(3n) .blog-card-visual {
